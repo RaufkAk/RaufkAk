@@ -1,19 +1,16 @@
-# 💫 About Me:
-Hi, I’m **Rauf Kutay Akyıldız** 👋  
-- 🎓 Software Development student at **Yeditepe University**  
-- 📱 Passionate about **Mobile Development** (Flutter, Kotlin, Android)  
-- 🧠 Curious about **AI & Data Science**  
+# Rauf Kutay Akyıldız
 
----
+I’m a final-year Software Development student at Yeditepe University with a minor in Mathematics. I work on internal tools for the Customer Experience team at Eczacıbaşı Building Products.
 
-## 🌐 Socials:
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/rauf-kutay-a-574983238/) 
+My current focus is backend development and applied AI. At work, I’ve used Python, FastAPI and PostgreSQL to build a request management app and trained an image classifier to help organize product photos.
 
-# 💻 Tech Stack:
-![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white) ![Kotlin](https://img.shields.io/badge/kotlin-%237F52FF.svg?style=for-the-badge&logo=kotlin&logoColor=white) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![Firebase](https://img.shields.io/badge/firebase-%23039BE5.svg?style=for-the-badge&logo=firebase) ![Insomnia](https://img.shields.io/badge/Insomnia-black?style=for-the-badge&logo=insomnia&logoColor=5849BE) ![Flutter](https://img.shields.io/badge/Flutter-%2302569B.svg?style=for-the-badge&logo=Flutter&logoColor=white) ![JWT](https://img.shields.io/badge/JWT-black?style=for-the-badge&logo=JSON%20web%20tokens) ![Firebase](https://img.shields.io/badge/firebase-a08021?style=for-the-badge&logo=firebase&logoColor=ffcd34) ![SQLite](https://img.shields.io/badge/sqlite-%2307405e.svg?style=for-the-badge&logo=sqlite&logoColor=white) ![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=for-the-badge&logo=Canva&logoColor=white) ![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![Arduino](https://img.shields.io/badge/-Arduino-00979D?style=for-the-badge&logo=Arduino&logoColor=white)
+## Selected projects
 
+- **[EventPlanner](https://github.com/RaufkAk/EventPlanner/tree/main/booking-service)** · Java, Spring Boot, RabbitMQ  
+  I built the booking service for this team project. It checks ticket availability, coordinates simulated payments and publishes booking events for email confirmation.
+- **[Football Transfer Prediction](https://github.com/RaufkAk/FootballTransferPrediction)** · Python, FastAPI, scikit-learn  
+  A simulator that lets users change inputs such as playing time and contract length to see how a model’s estimate of a player’s market value changes.
+- **[NewsAnalyzer](https://github.com/RaufkAk/NewsAnalyzer)** · Python, Streamlit, SQLite  
+  A dashboard for browsing collected news, tracking trends and exploring keywords.
 
----
-[![](https://visitcount.itsvg.in/api?id=RaufkAk&icon=0&color=0)](https://visitcount.itsvg.in)
-
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+[LinkedIn](https://www.linkedin.com/in/rauf-kutay-a-574983238/)
